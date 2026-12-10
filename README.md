@@ -1,37 +1,39 @@
 # Daniel Accatino
 
-I build multi-agent AI systems in Python that run on their own, watch their spending, and check their own work.
+I build AI systems that run like a kingdom: one human gives the orders, and squads of agents carry them out,
+commanding other squads within ranks held by written laws and system permissions.
 
 **What I've built**
 
-- **Multi-agent systems in production, in Python.** Separate programs, each in its own process: one turns orders into
-  finished tasks, with agents that plan the work, build it, check it and repair what fails; another is a reasoning
-  engine where several model roles argue a question in turns, keep a long-term memory, and can drive other software
-  through a command manifest. They have run against live providers for months.
-- **A team of AI coding agents on one machine.** Nearly forty agents on Claude Code, Codex, Gemini and Kimi, grouped
-  in squads that run under separate Linux users, under written rules and ranks. A launcher starts and records the
-  unattended runs, and work moves between author, reviewer and verifier as written handoffs.
-  How it runs, with five weeks of numbers from the author–critic loop:
-  [case study](https://github.com/zerdastudio/zerdastudio/blob/main/case-study-manual-orchestration.md).
+- **A hybrid system.** Squads of AI coding agents from four providers (Claude Code, Codex, Gemini, Kimi) on Linux, and
+  independent multi-agent programs in Python, each in its own process.
+- **Laws, not prompts.** Written laws set who does what, and system permissions decide what each squad can touch:
+  squads run under separate system users on Linux, so the operating system, not the prompt, decides what a squad can
+  read and write. Small matters are settled inside the system by its laws; what reaches me is the result of my orders,
+  and the decisions that matter.
+- **Separate roles, with a record.** One builds, another criticises and proves each defect, another installs and runs.
+  Squads talk through written letters in fixed places, so every step leaves a record. One squad's author–critic loop,
+  with its numbers: [case study](https://github.com/zerdastudio/zerdastudio/blob/main/case-study-manual-orchestration.md).
+- **Python programs.** A connected system that turned orders into finished tasks, and a reasoning engine: several model
+  roles examine a question in turns, keep a long-term memory, and drive other software through a command manifest.
+- **Months of work, written down.** One squad's release notes run from July to November 2026.
 
-**Pieces of it, rewritten as standalone libraries** (MIT, tested in CI, on PyPI)
+**Open-source libraries on GitHub and PyPI, with tests**
 
-- [llm-router](https://github.com/zerdastudio/llm-router): fallback chains, a spending cap per role, reserved before
-  each call, and a ledger of every attempt, inside your own Python process.
-- [vector-memory](https://github.com/zerdastudio/vector-memory): long-term memory for an agent in one SQLite file,
-  built so it does not quietly rot.
+- [llm-router](https://github.com/zerdastudio/llm-router): fallback chains, a spending cap, a ledger of every call.
+- [vector-memory](https://github.com/zerdastudio/vector-memory): long-term memory for an agent in one SQLite file.
 
 ```bash
 pip install zerda-llm-router vector-memory
 ```
 
-**Also:** [ai-csv-batch](https://github.com/zerdastudio/ai-csv-batch) (MIT, with offline tests): run every row of a CSV
-through Claude, GPT or Gemini, with retries, resume after a crash and a cost log.
-
 **What I can build for you**
 
-- Agents that work through your documents, data or back-office tasks, with a human check where it matters.
-- LLM integrations across several providers, with fallback, spending caps and a cost log.
-- Setups where several AI agents work in parallel without stepping on each other.
+- Squads of AI coding agents working on your project (Claude Code, Codex, Gemini, Kimi Code), with fixed roles,
+  written hand-offs and a review step.
+- API integrations with several AI providers, with fallback between them, a spending cap and a log of what every call
+  costs.
+- Long-term memory for an AI agent.
+- Python automation: scripts and services that call and coordinate external platforms.
 
 **Contact:** contact.zerdastudio@gmail.com · based in Italy · English and Italian
