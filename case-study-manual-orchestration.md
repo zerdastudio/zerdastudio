@@ -40,14 +40,14 @@ six groups, each with its own job:
 |---|---|---|
 | core squad | builds and reviews the system and the other squads; installs what I approve | 3 (all Claude Code) |
 | special squad | builds and reviews new squads when the core squad hands them over, one member per provider | 4 (Claude Code, Codex, Antigravity, Kimi Code) |
-| research team | keyword research and checks for the page factory | 4 (2 Claude Code, Codex, Antigravity) |
+| research team | research and checks for the production system's tasks | 4 (2 Claude Code, Codex, Antigravity) |
 | video squad | video production | 3 (2 Claude Code, Codex) |
 | business strategy | markets, offers and prices; commissions the research | 1 (Claude Code) |
 | assistant | tells me what is waiting for my decision | 1 (Antigravity) |
 
 Another 17 agents are installed and started on request: a documents squad, one agent per marketplace, a
 critic and a researcher for the market team, spare agents from other providers, and a few more. Under the squads
-runs the automatic part: a page factory that turns a search phrase into a published page, checks it and repairs it
+runs the automatic part: a production system that turns orders into finished tasks, checks them and repairs them
 on its own. The squads build and change it; it runs by itself.
 
 ## Why not fully automatic

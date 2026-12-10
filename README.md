@@ -4,11 +4,12 @@ I build multi-agent AI systems in Python that run on their own, watch their spen
 
 **What I've built**
 
-- **A multi-agent system in production, in Python.** One side turns a research query into a published web page:
-  agents plan it, build it, check it, and repair what fails. The other is a reasoning engine where several model
-  roles argue a question and keep a long-term memory. It has run against live providers for months.
-- **A team of AI coding agents on one machine.** About thirty agents on Claude Code, Codex, Gemini and Kimi,
-  grouped in squads that run under separate Linux users. A launcher starts and records the
+- **Multi-agent systems in production, in Python.** Separate programs, each in its own process: one turns orders into
+  finished tasks, with agents that plan the work, build it, check it and repair what fails; another is a reasoning
+  engine where several model roles argue a question in turns, keep a long-term memory, and can drive other software
+  through a command manifest. They have run against live providers for months.
+- **A team of AI coding agents on one machine.** Nearly forty agents on Claude Code, Codex, Gemini and Kimi, grouped
+  in squads that run under separate Linux users, under written rules and ranks. A launcher starts and records the
   unattended runs, and work moves between author, reviewer and verifier as written handoffs.
   How it runs, with five weeks of numbers from the author–critic loop:
   [case study](https://github.com/zerdastudio/zerdastudio/blob/main/case-study-manual-orchestration.md).
