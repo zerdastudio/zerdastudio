@@ -14,8 +14,9 @@ commanding other squads within ranks held by written laws and system permissions
 - **Separate roles, with a record.** One builds, another criticises and proves each defect, another installs and runs.
   Squads talk through written letters in fixed places, so every step leaves a record. One squad's author–critic loop,
   with its numbers: [case study](https://github.com/zerdastudio/zerdastudio/blob/main/case-study-manual-orchestration.md).
-- **Python programs.** A connected system that turned orders into finished tasks, and a reasoning engine: several model
-  roles examine a question in turns, keep a long-term memory, and drive other software through a command manifest.
+- **Python programs.** A connected system that turned orders into finished tasks, and Circle Kingdom (Kingdom 2), a
+  reasoning engine: several model roles examine a question in turns, keep a long-term memory, and can drive other
+  software through a command manifest, as it has done end to end.
 - **Months of work, written down.** One squad's release notes run from July to November 2026.
 
 **Open-source libraries on GitHub and PyPI, with tests**
