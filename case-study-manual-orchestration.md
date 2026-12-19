@@ -66,8 +66,8 @@ precise case to fix, while a fault that ships is found by a client.
 1. **The author builds** a piece of work: a design, code with its tests, an install package, a public text.
 2. **The author writes to the critic**: what changed, the fingerprints of the files, and where to look first.
 3. **The critic re-runs the checks itself** instead of trusting the author's numbers, and answers with a **verdict**:
-   *passes*, *passes with notes*, or *does not pass*. Every defect gets a label (D1, D2…) and, whenever it can be
-   measured, a **reproducible case**:
+   *passes*, *passes with notes*, or *does not pass*. Every defect usually gets a label (D1, D2…) and, whenever it can
+   be measured, a **reproducible case**:
    the command, what was expected, what came out, and a counter-proof showing the case also passes on the fixed version.
 4. **The author fixes and sends a new version.** Every verdict names the SHA-256 of the file it was about, so any
    later change shows up as a new fingerprint and needs a new verdict.
@@ -89,6 +89,10 @@ reads the verdict line. Letters to other agents, forwarded letters and letters w
 
 Read with care: many "passed as submitted" verdicts are the second or third round of a piece that was sent back first,
 so the share of work that passes **at the first attempt** is lower than 40%.
+
+This count is by letter. A later one reads the defects inside the same 529 letters, 949 of them:
+[What the reviewer flagged](https://github.com/zerdastudio/ai-agent-review-case-studies/blob/main/part-2-what-the-reviewer-flagged.md),
+part 2 of the series [Reviewing the work of AI agents](https://github.com/zerdastudio/ai-agent-review-case-studies).
 
 ## Three faults the loop caught
 
