@@ -5,7 +5,9 @@
 I build AI systems that run like a kingdom: one person gives the orders, and armies of AI agents carry them out
 within fixed roles, written rules and system permissions.
 
-**What I've built**
+Zerda Studio · Realm of System Intelligence
+
+## What I've built
 
 - **Agents from four providers, on Linux.** Formations of AI coding agents (Claude Code, Codex, Gemini, Kimi Code) run
   under their own system users, usually one per formation and provider, so the operating system, not the prompt, decides
@@ -18,15 +20,16 @@ within fixed roles, written rules and system permissions.
   [case study](https://github.com/zerdastudio/zerdastudio/blob/main/case-study-manual-orchestration.md). Three more
   counts of what that review does:
   [Reviewing the work of AI agents](https://github.com/zerdastudio/ai-agent-review-case-studies).
-- **Python programs.** A production system that turned orders into finished tasks, and Circle Kingdom, an
-  experimental reasoning engine, not in active development: several model roles examine a question in turns, keep a
-  long-term memory, and can drive other software through a command manifest.
+- **Python programs.** A private production system that turns orders into finished tasks, and Circle Kingdom, a
+  reasoning engine — a research project: several model roles examine a question in turns, keep a long-term memory,
+  and can drive other software through a command manifest.
 
-**Open-source libraries, MIT-licensed, on GitHub and PyPI, with tests**
+## Open-source libraries, MIT-licensed, on GitHub and PyPI, with tests
 
-- [llm-router](https://github.com/zerdastudio/llm-router): fallback chains per role, a per-role spending guard, and a
-  ledger of every call with its cost.
+- [llm-router](https://github.com/zerdastudio/llm-router): fallback chains per role, a per-role spending cap, and a
+  ledger of every call with its cost. 99 tests, run in CI.
 - [vector-memory](https://github.com/zerdastudio/vector-memory): long-term memory for an agent in one SQLite file.
+  80 tests, run in CI.
 
 ```bash
 pip install zerda-llm-router vector-memory
