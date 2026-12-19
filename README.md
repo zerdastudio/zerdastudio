@@ -2,9 +2,6 @@
 
 **AI Systems Developer**
 
-I build AI systems that run like a kingdom: one person gives the orders, and armies of AI agents carry them out
-within fixed roles, written rules and system permissions.
-
 Zerda Studio · Realm of System Intelligence
 
 ## What I've built
