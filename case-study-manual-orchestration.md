@@ -1,6 +1,6 @@
 # A kingdom without a king doesn't go forward
 
-*How I run a team of AI coding agents with a human in charge, and what five weeks of an author–critic loop look like
+*How I run armies of AI coding agents with a human in charge, and what five weeks of an author–critic loop look like
 in numbers. Data from 15 October to 20 November 2026.*
 
 ## The short version
@@ -20,35 +20,35 @@ are told below.
 - **Several coding agents from different providers**, working in the same system: Claude Code, Codex, Gemini
   (Antigravity) and Kimi Code. On 20 November: 16 active agents, of which 9 on Claude Code, 3 on Codex, 3 on Antigravity
   and 1 on Kimi Code.
-- **Squads, not a crowd.** Agents are grouped in squads with fixed roles: who writes, who criticises, who verifies.
-  Squads run under their own system users, usually one per squad and provider.
+- **Formations, not a crowd.** Agents are grouped in formations with fixed roles: who writes, who criticises, who
+  verifies. Formations run under their own system users, usually one per formation and provider.
 - **Mail, not chat.** Agents talk through file-based mailboxes. A letter about a piece of work names its files with
   the SHA-256 fingerprint of each one, so a review refers to an exact version.
 - **Models through APIs, too.** The system behind this has seven model providers configured (Anthropic,
   OpenAI, Google, Mistral, DeepSeek, Cohere, OpenRouter), with fallback chains per role and a ledger of what the calls
   cost. The routing part is public, with spending caps and the cost of every call:
   [`llm-router`](https://github.com/zerdastudio/llm-router).
-- **A human at the top.** The squads never ship a change on their own. I decide what gets built, and I approve
+- **A human at the top.** The formations never ship a change on their own. I decide what gets built, and I approve
   every change to the system before it goes out.
 
 ## Beyond the pair: the kingdom
 
-The author and the critic are one squad among several. On 20 November the agent registry lists 16 active agents in
-six groups, each with its own job:
+The author and the critic belong to one squad among several, the core squad. On 20 November the agent registry lists
+16 active agents in six groups, each with its own job:
 
 | group | job | active agents |
 |---|---|---|
-| core squad | builds and reviews the system and the other squads; installs what I approve | 3 (all Claude Code) |
-| special squad | builds and reviews new squads when the core squad hands them over, one member per provider | 4 (Claude Code, Codex, Antigravity, Kimi Code) |
+| core squad | builds and reviews the system and the other formations; installs what I approve | 3 (all Claude Code) |
+| special squad | builds and reviews new formations when the core squad hands them over, one member per provider | 4 (Claude Code, Codex, Antigravity, Kimi Code) |
 | research team | research and checks for the production system's tasks | 4 (2 Claude Code, Codex, Antigravity) |
 | video squad | video production | 3 (2 Claude Code, Codex) |
 | business strategy | markets, offers and prices; commissions the research | 1 (Claude Code) |
 | assistant | tells me what is waiting for my decision | 1 (Antigravity) |
 
 Another 17 agents are installed and started on request: a documents squad, one agent per marketplace, a
-critic and a researcher for the market team, spare agents from other providers, and a few more. Under the squads
+critic and a researcher for the market team, spare agents from other providers, and a few more. Under the formations
 runs the automatic part: a production system that turns orders into finished tasks, checks them and repairs them
-on its own. The squads build and change it; it runs by itself.
+on its own. The formations build and change it; it runs by itself.
 
 ## Why not fully automatic
 
@@ -111,7 +111,7 @@ test that catches it, and the critic re-ran 22 mutants against the new suite: al
 **3. A false claim in this very showcase.** The first plan for this public profile said that every agent runs under
 its own system user. The critic wrote a script that reads the plan and the agent registry: two pairs of agents share
 a user. The sentence would have described a protection that does not exist. It was corrected before anything was
-published, and that is why the setup above says "usually one per squad and provider".
+published, and that is why the setup above says "usually one per formation and provider".
 
 ## Limits
 
@@ -121,6 +121,6 @@ published, and that is why the setup above says "usually one per squad and provi
 
 ## Work with me
 
-I build and run systems like this for other people's work: multi-provider LLM integration in Python, squads of
+I build and run systems like this for other people's work: multi-provider LLM integration in Python, formations of
 coding agents from different providers, and the person in charge who keeps them honest.
 More on my [GitHub profile](https://github.com/zerdastudio).
