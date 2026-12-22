@@ -17,9 +17,10 @@ Zerda Studio · Realm of System Intelligence
   [case study](https://github.com/zerdastudio/zerdastudio/blob/main/case-study-manual-orchestration.md). Three more
   counts of what that review does:
   [Reviewing the work of AI agents](https://github.com/zerdastudio/ai-agent-review-case-studies).
-- **Python programs.** A private production system that turns orders into finished tasks, and Circle Kingdom, a
-  reasoning engine — a research project: several model roles examine a question in turns, keep a long-term memory,
-  and can drive other software through a command manifest.
+- **Python programs.** A private production system that turns orders into finished tasks, and
+  [Circle Kingdom](https://github.com/zerdastudio/circle-kingdom), a reasoning engine — a research project: several
+  model roles examine a question in turns, keep a long-term memory, and can drive other software through a command
+  manifest.
 
 What holds these pieces together, who decides, and where each one can be checked:
 [The system behind the work](https://github.com/zerdastudio/zerdastudio/blob/main/the-system-behind-the-work.md).
