@@ -1,28 +1,36 @@
 # The system behind the work
 
-*By Daniel Accatino · Zerda Studio · as of 19 December 2026*
+*By Daniel Accatino · Zerda Studio · as of 22 December 2026*
 
 Zerda Studio is one developer and a system of AI agents. I give the orders, and the decisions that matter are mine.
 The agents build, review and operate the software, in formations with written roles. The rest of this profile shows
-single pieces: two libraries, a case study, a series on review. This page says what holds them together.
+single pieces: two libraries, a reasoning engine, a case study, a series on review. This page says what holds them
+together.
 
 ## In short
 
 - **Who decides.** One person. I give the orders and decide what is built, what is published and what is spent. From
   an order to its result, the agents work on their own.
-- **What the system has produced.** Two open-source Python libraries; four published case studies on how the agents'
-  work is reviewed; a private production system; Circle Kingdom, a reasoning engine; and a layer that speaks with
-  people.
-- **Where to check it.** The libraries, their tests and the case studies with their tables are public: the links are
-  in the next section. How the system is run is described after that, from a record that stays private.
+- **What the system has produced.** Two open-source Python libraries; Circle Kingdom, an open-source reasoning
+  engine; four published case studies on how the agents' work is reviewed; a private production system; and a layer
+  that speaks with people.
+- **Where to check it.** The libraries, Circle Kingdom, their tests and the case studies with their tables are
+  public: the links are in the next section. How the system is run is described after that, from a record that stays
+  private.
 
 ## What is public, and where to check it
 
-- **[llm-router](https://github.com/zerdastudio/llm-router)** (on PyPI as `zerda-llm-router`, version 2.0.0): fallback
-  chains per role, a spending cap per role, and a ledger of every call with its cost. Its README says where it comes
-  from: the routing layer of a multi-agent system I built, rewritten as a standalone library.
-- **[vector-memory](https://github.com/zerdastudio/vector-memory)** (on PyPI, version 2.0.1): long-term memory for an
-  agent in one SQLite file. Its README says the same of the memory layer of that system.
+- **[llm-router](https://github.com/zerdastudio/llm-router)** (on PyPI as `zerda-llm-router`, version 2.1.0): fallback
+  chains per role, a premium and a standard chain to switch between, a spending cap per role, and a ledger of every
+  call with its cost. Its README says where it comes from: the routing layer of Circle Kingdom and of the private
+  production system, rewritten as a standalone library.
+- **[vector-memory](https://github.com/zerdastudio/vector-memory)** (on PyPI as `zerda-vector-memory`, version 2.0.3):
+  long-term memory for an agent in one SQLite file. Its README says it is the memory layer of a multi-agent system I
+  built, rewritten as a standalone library.
+- **[Circle Kingdom](https://github.com/zerdastudio/circle-kingdom)**: a reasoning engine, a research project, public
+  since 22 December 2026. Several model roles examine a question in turns, keep a long-term memory, and can drive
+  other software through a command manifest. Its example and its 35 offline tests run without keys; its case study
+  reads the project's own release notes.
 - **[One author–reviewer pair, with its numbers](case-study-manual-orchestration.md)**: a case study on the loop
   between the agent that builds and the agent that reviews.
 - **[Reviewing the work of AI agents](https://github.com/zerdastudio/ai-agent-review-case-studies/releases/tag/v1.1)**:
@@ -89,8 +97,9 @@ the core team builds it or delegates it. This page went that way.
 them:
 
 - a private production system that turns orders into finished tasks;
-- Circle Kingdom, a reasoning engine — a research project: several model roles examine a question in turns, keep a
-  long-term memory, and can drive other software through a command manifest;
+- [Circle Kingdom](https://github.com/zerdastudio/circle-kingdom), a reasoning engine — a research project: several
+  model roles examine a question in turns, keep a long-term memory, and can drive other software through a command
+  manifest;
 - a layer that speaks with people in natural language and is kept apart from the other two's secrets.
 
 **Three formations, by their trade.**
@@ -128,3 +137,6 @@ them:
 ## Versions
 
 - **v1** (19 December 2026): first version. The number of agents and the list of public pieces are those of that date.
+- **v2** (22 December 2026): Circle Kingdom is public and linked; the list of public pieces and the versions of the
+  libraries are those of that date. The section on how the system is run still describes 19 December 2026: only the
+  link to Circle Kingdom is new there.

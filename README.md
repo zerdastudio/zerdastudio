@@ -28,11 +28,11 @@ What holds these pieces together, who decides, and where each one can be checked
 ## Open-source libraries, MIT-licensed, on GitHub and PyPI, with tests
 
 - [llm-router](https://github.com/zerdastudio/llm-router) ([PyPI](https://pypi.org/project/zerda-llm-router/)):
-  fallback chains per role, a per-role spending cap, and a ledger of every call with its cost. 99 tests, run in
-  CI.
+  fallback chains per role, a per-role spending cap, and a ledger of every call with its cost. 120 offline tests, run
+  in CI.
 - [vector-memory](https://github.com/zerdastudio/vector-memory)
   ([PyPI](https://pypi.org/project/zerda-vector-memory/)): long-term memory for an agent in one SQLite file.
-  80 tests, run in CI.
+  80 offline tests, run in CI.
 
 ```bash
 pip install zerda-llm-router zerda-vector-memory
