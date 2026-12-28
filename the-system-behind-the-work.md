@@ -29,7 +29,7 @@ together.
   built, rewritten as a standalone library.
 - **[Circle Kingdom](https://github.com/zerdastudio/circle-kingdom)**: a reasoning engine, a research project, public
   since 22 December 2026. Several model roles examine a question in turns, keep a long-term memory, and can drive
-  other software through a command manifest. Its example and its 35 offline tests run without keys; its case study
+  other software through a command manifest. Its example and its 36 offline tests run without keys; its case study
   reads the project's own release notes.
 - **[One author–reviewer pair, with its numbers](case-study-manual-orchestration.md)**: a case study on the loop
   between the agent that builds and the agent that reviews.
