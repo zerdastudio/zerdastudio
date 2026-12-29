@@ -14,7 +14,7 @@ Zerda Studio · Realm of System Intelligence
   version it was about.
 - **A review step on every change.** One agent builds, another reviews and backs each defect it can measure with a
   reproducible case, and I decide what is published. One author–reviewer pair, with its numbers:
-  [case study](https://github.com/zerdastudio/zerdastudio/blob/main/case-study-manual-orchestration.md). Five more
+  [case study](https://github.com/zerdastudio/zerdastudio/blob/main/case-study-manual-orchestration.md). Six more
   counts of what that review does:
   [Reviewing the work of AI agents](https://github.com/zerdastudio/ai-agent-review-case-studies).
 - **Python programs.** A private production system that turns orders into finished tasks, and
