@@ -4,6 +4,8 @@
 
 Zerda Studio · Realm of System Intelligence
 
+I build systems with multiple AI agents, organized like a government. Security is built into the software architecture, and memory is reviewed before it's stored. I also build the software around them: Python programs that connect them to the tools you already use.
+
 ## What I've built
 
 - **Agents from four providers, on Linux.** Formations of AI coding agents (Claude Code, Codex, Gemini, Kimi Code) run
