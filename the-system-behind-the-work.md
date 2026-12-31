@@ -1,6 +1,6 @@
 # The system behind the work
 
-*By Daniel Accatino · Zerda Studio · as of 25 December 2026*
+*By Daniel Accatino · Zerda Studio · as of 31 December 2026*
 
 Zerda Studio is one developer and a system of AI agents. I give the orders, and the decisions that matter are mine.
 The agents build, review and operate the software, in formations with written roles. The rest of this profile shows
@@ -12,7 +12,7 @@ together.
 - **Who decides.** One person. I give the orders and decide what is built, what is published and what is spent. From
   an order to its result, the agents work on their own.
 - **What the system has produced.** Two open-source Python libraries; Circle Kingdom, an open-source reasoning
-  engine; six published case studies on how the agents' work is reviewed; a private production system; and a layer
+  engine; seven published case studies on how the agents' work is reviewed; a private production system; and a layer
   that speaks with people.
 - **Where to check it.** The libraries, Circle Kingdom, their tests and the case studies with their tables are
   public: the links are in the next section. How the system is run is described after that, from a record that stays
@@ -20,11 +20,11 @@ together.
 
 ## What is public, and where to check it
 
-- **[llm-router](https://github.com/zerdastudio/llm-router)** (on PyPI as `zerda-llm-router`, version 2.1.3): fallback
+- **[llm-router](https://github.com/zerdastudio/llm-router)** (on PyPI as `zerda-llm-router`, version 2.1.5): fallback
   chains per role, a premium and a standard chain to switch between, a spending cap per role, and a ledger of every
   call with its cost. Its README says where it comes from: the routing layer of Circle Kingdom and of the private
   production system, rewritten as a standalone library.
-- **[vector-memory](https://github.com/zerdastudio/vector-memory)** (on PyPI as `zerda-vector-memory`, version 2.0.3):
+- **[vector-memory](https://github.com/zerdastudio/vector-memory)** (on PyPI as `zerda-vector-memory`, version 2.0.6):
   long-term memory for an agent in one SQLite file. Its README says it is the memory layer of a multi-agent system I
   built, rewritten as a standalone library.
 - **[Circle Kingdom](https://github.com/zerdastudio/circle-kingdom)**: a reasoning engine, a research project, public
@@ -33,30 +33,34 @@ together.
   reads the project's own release notes.
 - **[One author–reviewer pair, with its numbers](case-study-manual-orchestration.md)**: a case study on the loop
   between the agent that builds and the agent that reviews.
-- **[Reviewing the work of AI agents](https://github.com/zerdastudio/ai-agent-review-case-studies/releases/tag/v1.4)**:
-  five parts, with the tables and the scripts that redo the counts. The first three are counted on the project's own
+- **[Reviewing the work of AI agents](https://github.com/zerdastudio/ai-agent-review-case-studies/releases/tag/v1.6)**:
+  seven parts, with the tables and the scripts that redo the counts. The first three are counted on the project's own
   record, and show three things this page states:
   - a reviewer agent stands between the author agent and delivery (part 1, on 157 deliveries);
   - the agents talk through letters, and the letters say what happened to each defect the reviewer flagged (part 2,
     949 defects in 529 review letters);
   - critics of four model families wrote critiques on technical assets (part 3, 33 critiques on 8 assets).
 
-  The last two count what short AI reviews found in the project's own code:
+  The other four count what AI reviews found in the project's own code:
   - twelve reviews found 17 defects not yet fixed, in code that had passed three rounds of critique (part 4);
   - eighteen reviews of one library before a release found 37 distinct defects: 24 fixed in that release, 13 in the
-    next (part 5).
+    next (part 5);
+  - a second AI review added defects to fifteen first ones, and which kind of reviewer added more depends on who
+    judges (part 6);
+  - after the fixes, 28 of the 42 defects accepted in part 6 no longer show in the published cases, and new reviews
+    of the fixed code still found more than three defects each on average (part 7).
 
 ## How the system is run
 
-This section describes how the system is governed, as of 19 December 2026. Its record is private: the laws, the map of
-roles and the table of agents are not published. Where a public piece shows the same thing, it is named beside the
-sentence.
+This section describes how the system is governed, as of 19 December 2026; the number of agents was counted
+on 27 December 2026. Its record is private: the laws, the map of roles and the table of agents are not published.
+Where a public piece shows the same thing, it is named beside the sentence.
 
 **One person at the top.** I decide what is built, what is published and what is spent. Under me, agents take orders
 from other agents, in ranks, and carry them out without asking me to confirm; when two orders conflict, the higher
 rank wins. I come in where a decision is mine, or where it takes my identity: an account, a payment, a signature.
 
-**Between 30 and 40 agents**, on four agent programs: Claude Code, Codex, Gemini and Kimi Code. Not all run at once:
+**About 40 agents**, on four agent programs: Claude Code, Codex, Gemini and Kimi Code. Not all run at once:
 several are dormant and opened on demand.
 
 **Two branches answer to me.**
@@ -147,3 +151,8 @@ them:
   link to Circle Kingdom is new there.
 - **v3** (25 December 2026): the series at v1.4, with parts 4 and 5, and the current version of llm-router. How the
   system is run is still described as of 19 December 2026.
+- **v4** (29 December 2026): the number of agents, counted again on 27 December, the series at v1.5, with part 6, the
+  current versions of llm-router
+  and vector-memory, and the number of tests of Circle Kingdom. The rest of how the system is run is still described as
+  of 19 December 2026.
+- **v5** (31 December 2026): the series at v1.6, with part 7, the last. Nothing else changes.
