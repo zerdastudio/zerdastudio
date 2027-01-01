@@ -34,7 +34,7 @@ What holds these pieces together, who decides, and where each one can be checked
   in CI.
 - [vector-memory](https://github.com/zerdastudio/vector-memory)
   ([PyPI](https://pypi.org/project/zerda-vector-memory/)): long-term memory for an agent in one SQLite file.
-  380 offline tests, run in CI.
+  426 offline tests, run in CI.
 
 ```bash
 pip install zerda-llm-router zerda-vector-memory
