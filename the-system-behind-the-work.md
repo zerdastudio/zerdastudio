@@ -1,6 +1,6 @@
 # The system behind the work
 
-*By Daniel Accatino · Zerda Studio · as of 31 December 2026*
+*By Daniel Accatino · Zerda Studio · as of 1 January 2027*
 
 Zerda Studio is one developer and a system of AI agents. I give the orders, and the decisions that matter are mine.
 The agents build, review and operate the software, in formations with written roles. The rest of this profile shows
@@ -20,11 +20,11 @@ together.
 
 ## What is public, and where to check it
 
-- **[llm-router](https://github.com/zerdastudio/llm-router)** (on PyPI as `zerda-llm-router`, version 2.1.5): fallback
+- **[llm-router](https://github.com/zerdastudio/llm-router)** (on PyPI as `zerda-llm-router`, version 2.1.6): fallback
   chains per role, a premium and a standard chain to switch between, a spending cap per role, and a ledger of every
   call with its cost. Its README says where it comes from: the routing layer of Circle Kingdom and of the private
   production system, rewritten as a standalone library.
-- **[vector-memory](https://github.com/zerdastudio/vector-memory)** (on PyPI as `zerda-vector-memory`, version 2.0.6):
+- **[vector-memory](https://github.com/zerdastudio/vector-memory)** (on PyPI as `zerda-vector-memory`, version 2.0.7):
   long-term memory for an agent in one SQLite file. Its README says it is the memory layer of a multi-agent system I
   built, rewritten as a standalone library.
 - **[Circle Kingdom](https://github.com/zerdastudio/circle-kingdom)**: a reasoning engine, a research project, public
@@ -156,3 +156,4 @@ them:
   and vector-memory, and the number of tests of Circle Kingdom. The rest of how the system is run is still described as
   of 19 December 2026.
 - **v5** (31 December 2026): the series at v1.6, with part 7, the last. Nothing else changes.
+- **v6** (1 January 2027): the current versions of llm-router and vector-memory. Nothing else changes.
