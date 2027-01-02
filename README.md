@@ -4,7 +4,7 @@
 
 Zerda Studio · Realm of System Intelligence
 
-I build systems with multiple AI agents, organized like a government. Security is built into the software architecture, and memory is reviewed before it's stored. I also build the software around them: Python programs that connect them to the tools you already use.
+I build systems with multiple AI agents, organized like a government. Security is built into the software architecture, and memory is reviewed before it's stored. Python for management tools and integrations that connect to the apps you already use.
 
 ## What I've built
 
